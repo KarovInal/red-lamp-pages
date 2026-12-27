@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Красный свет в салоне — руководство для владельца | Red Lamp</title>
+  <meta name="description" content="Как устроены режимы RED и NIR, что рассказать клиенту и когда отложить сеанс. Практическое руководство и памятка для команды салона.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="sun.svg">
+  <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-serif-4-cyrillic-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">К содержанию</a>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M8 5H5a1 1 0 0 0-1 1v15h16V6a1 1 0 0 0-1-1h-3M8 3h8v4H8zM8 14l3 3 5-6"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6zM18 11.5h1"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="sun.svg" width="36" height="36" alt="">red lamp</a>
+    <nav id="chapters" aria-label="Разделы руководства">
+      <a href="#light">Режимы</a><a href="#uses">Применение</a><a href="#safety">Безопасность</a><a href="#session">Сеанс</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="memo-link" href="#memo"><svg class="icon" aria-hidden="true"><use href="#list"/></svg>Памятка</a>
+    <button class="menu" aria-label="Меню разделов" aria-controls="chapters" aria-expanded="false" hidden><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="title">
+    <div class="lead">
+      <p class="label">Гид для владельца салона</p>
+      <h1 id="title">Красный свет<br><em>в салоне</em></h1>
+      <p class="intro">Как работает светодиодная панель, что чувствует клиент и&nbsp;как подготовиться к&nbsp;первому сеансу.</p>
+      <div class="actions">
+        <a class="button" href="#light">Как это работает <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="text-link" href="#safety">Перед сеансом <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="gallery" role="region" aria-label="Как выглядит процедура" aria-roledescription="Карусель">
+      <figure><img src="../assets/skin-v1.webp" width="1254" height="1254" fetchpriority="high" alt="Женщина в защитных очках перед включённой панелью на уровне лица"><figcaption>Свет для лица</figcaption></figure>
+      <figure hidden><img src="../assets/hero-tabletop-v1.webp" width="1254" height="1254" alt="Настольная панель на наклонной подставке с экраном управления сбоку"><figcaption>Настольная панель</figcaption></figure>
+      <figure hidden><img src="../assets/relaxation-v1.webp" width="1254" height="1254" alt="Клиент в защитных очках сидит в кресле напротив вертикальной панели"><figcaption>Панель на стойке</figcaption></figure>
+      <div class="gallery-controls" hidden>
+        <span class="counter" aria-live="polite" aria-atomic="true">01 / 03</span>
+        <button aria-label="Предыдущая иллюстрация"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button aria-label="Следующая иллюстрация"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <ul class="wrap facts" aria-label="Что важно знать">
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="6" width="10" height="36" rx="3"/><path d="M10 12v1m0 7v1m0 7v1m0 7v1M21 16l12-5m-12 13h12m-12 8 12 5M41 6q-6 18 0 36"/></svg>
+      <div><h2>Без контакта</h2><p>Свет падает на открытую кожу. Панель не касается тела.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 32h42M13 32a11 11 0 0 1 22 0M24 7v7M7 15l5 5m29-5-5 5M8 38h32M3 25l4 1m38-1-4 1"/></svg>
+      <div><h2>Без ультрафиолета</h2><p>В режимах RED и NIR нет ультрафиолетовых лучей.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 24q21-27 42 0-21 27-42 0Z"/><circle cx="24" cy="24" r="8"/><path d="m20 24 3 3 5-6"/></svg>
+      <div><h2>С защитой глаз</h2><p>Специальные очки остаются на&nbsp;клиенте весь сеанс.</p></div></li>
+  </ul>
+
+  <section class="block wrap" id="light">
+    <p class="label">01 &nbsp; / &nbsp; Как это работает</p>
+    <h2>Два вида света, три режима</h2>
+    <p class="deck">Панель направляет на кожу красный и ближний инфракрасный свет (NIR). Часть света отражается от кожи, часть рассеивается и поглощается тканями. От длины волны зависит, как глубоко может проникнуть свет.</p>
+    <div class="pair light-pair">
+      <div class="mode-copy">
+        <div class="switch" role="group" aria-label="Режим панели" hidden>
+          <button data-mode="red" aria-pressed="false">Красный</button>
+          <button data-mode="nir" aria-pressed="false">NIR <span>(ИК)</span></button>
+          <button data-mode="both" aria-pressed="true">Вместе</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <div id="red">
+            <h3>Красный свет <small>RED</small></h3>
+            <p>Клиент видит красное свечение. Больше света поглощается ближе к поверхности кожи. Этот диапазон изучают, в частности, в связи с изменениями текстуры кожи.</p>
+          </div>
+          <div id="nir">
+            <h3>Ближний инфракрасный <small>NIR</small></h3>
+            <p>Глаз не видит этот свет. Он может проникать глубже красного. Проверяйте режим и таймер на экране панели. Не смотрите на диоды, чтобы узнать, включены ли они.</p>
+          </div>
+          <div id="both">
+            <h3>Оба диапазона <small>RED + NIR</small></h3>
+            <p>Панель излучает оба вида света одновременно. Клиент видит только красный. Ближний инфракрасный свет (NIR) невидим и может проникать глубже красного.</p>
+          </div>
+        </div>
+        <p class="aside">В меню RLPRO совместный режим может называться <b>ALL</b>. По яркости свечения нельзя определить дозу света. Важны также мощность, расстояние и время.</p>
+      </div>
+      <figure class="scheme" data-active="both">
+        <svg viewBox="0 0 520 230" role="img" aria-label="Условная схема рассеивания света под поверхностью кожи. Красный обозначен сплошной линией, невидимый инфракрасный — пунктиром.">
+          <defs>
+            <linearGradient id="tissue" x2="0" y2="1"><stop stop-color="#f8a98b"/><stop offset="1" stop-color="#fbe6d6"/></linearGradient>
+            <linearGradient id="r" x2="0" y2="1"><stop stop-color="#e12a16"/><stop offset=".55" stop-color="#e12a16" stop-opacity=".85"/><stop offset="1" stop-color="#e12a16" stop-opacity="0"/></linearGradient>
+            <linearGradient id="n" x2="0" y2="1"><stop stop-color="#6c4467"/><stop offset=".73" stop-color="#6c4467"/><stop offset="1" stop-color="#6c4467" stop-opacity="0"/></linearGradient>
+            <pattern id="cells" width="54" height="30" patternUnits="userSpaceOnUse"><ellipse cx="22" cy="14" rx="19" ry="10" fill="none" stroke="#fff" stroke-width="2"/></pattern>
+          </defs>
+          <path fill="url(#tissue)" d="M0 94q65-12 130 0t130 0 130 0 130 0v136H0Z"/>
+          <path fill="#fbe4cd" d="M0 166q50-16 100 0t100 0 100 0 100 0 120 0v64H0Z"/>
+          <path fill="url(#cells)" opacity=".6" d="M0 180h520v50H0z"/>
+          <path fill="none" stroke="#e68971" stroke-width="9" d="M0 94q65-12 130 0t130 0 130 0 130 0"/>
+          <rect x="74" y="9" width="372" height="30" rx="9" fill="#403733"/>
+          <g stroke-width="5" fill="none">
+            <path class="red-ray" stroke="url(#r)" d="M110 33v121m88-121v121m88-121v121m88-121v121"/>
+            <path class="nir-ray" stroke="url(#n)" stroke-dasharray="9 6" d="M146 33v193m88-193v193m88-193v193m88-193v193"/>
+          </g>
+          <path class="red-ray" stroke="#ff674e" stroke-width="12" stroke-linecap="round" d="M106 32h8m80 0h8m80 0h8m80 0h8"/>
+          <path class="nir-ray" stroke="#dfbfdc" stroke-width="12" stroke-linecap="round" d="M142 32h8m80 0h8m80 0h8m80 0h8"/>
+        </svg>
+        <figcaption><div class="legend"><span class="red-ray">Красный</span><span class="nir-ray">Ближний ИК</span></div>Схема условная. Линии показывают, как свет ослабевает в тканях. Пунктиром обозначен невидимый свет.</figcaption>
+      </figure>
+    </div>
+    <details class="more"><summary>Что такое фотобиомодуляция?</summary>
+      <p>Так называют изменение активности клеток под действием света. Учёные изучают, как поглощённый свет влияет на выработку энергии в клетках и восстановление тканей. По одной схеме нельзя предсказать результат процедуры для конкретного человека. <a href="#sources">Обзоры исследований</a></p>
+    </details>
+  </section>
+
+  <section class="tint" id="uses">
+    <div class="wrap block">
+      <p class="label">02 &nbsp; / &nbsp; Применение</p>
+      <h2>Что рассказать клиенту</h2>
+      <p class="deck">Сначала спросите, чего человек ждёт от процедуры. Ниже — пять частых запросов и примеры ответов, которые помогут обсудить реальные возможности салона.</p>
+      <div class="pair cases">
+        <div class="case-photo"><img loading="lazy" src="../assets/skin-v1.webp" alt="" width="1254" height="1254"></div>
+        <div class="responses">
+          <details name="case" data-image="skin-v1" open><summary>Уход за кожей</summary>
+            <p>В ряде исследований участники отмечали, что мелкие морщины стали менее заметными. Эффект именно этой панели и срок изменений предсказать нельзя.</p>
+            <blockquote>«Свет можно включить в уход. Если захотите сравнить состояние кожи, сделайте фото при одинаковом освещении, без фильтров».</blockquote>
+          </details>
+          <details name="case" data-image="muscles-v1"><summary>Мышцы после тренировки</summary>
+            <p>Уточните, хочет ли клиент отдохнуть после нагрузки или его беспокоит боль. При боли или подозрении на травму отложите сеанс до консультации врача.</p>
+            <blockquote>«Вы можете спокойно отдохнуть во время сеанса. Мы не можем обещать, что мышцы восстановятся быстрее».</blockquote>
+          </details>
+          <details name="case" data-image="hair-v2"><summary>Волосы и кожа головы</summary>
+            <p>Некоторые световые устройства изучали при наследственном поредении волос. Результаты для одного прибора нельзя автоматически переносить на другой.</p>
+            <blockquote>«При выпадении волос сначала стоит выяснить причину у дерматолога. Он подскажет, подходит ли вам световая процедура».</blockquote>
+          </details>
+          <details name="case" data-image="joints-v1"><summary>Дискомфорт в суставах</summary>
+            <p>Если клиент жалуется на боль, скованность или отёк, не назначайте ему курс и не подбирайте режим по симптомам.</p>
+            <blockquote>«Давайте отложим сеанс. Сначала важно обсудить с врачом, почему беспокоит сустав и можно ли использовать панель».</blockquote>
+          </details>
+          <details name="case" data-image="relaxation-v1"><summary>Отдых и расслабление</summary>
+            <p>Предложите удобное кресло, уберите отвлекающие звуки и договоритесь о сигнале остановки. Во время процедуры клиенту важно бодрствовать.</p>
+            <blockquote>«Можно просто спокойно посидеть. Если станет жарко или некомфортно, сразу скажите, и я выключу панель».</blockquote>
+          </details>
+        </div>
+      </div>
+      <p class="footnote">Иллюстрации показывают расположение панели. Точное расстояние определяют по инструкции. <a href="#sources">Что известно об эффективности</a></p>
+    </div>
+  </section>
+
+  <section class="block wrap safety" id="safety">
+    <p class="label">03 &nbsp; / &nbsp; Безопасность</p>
+    <h2>Когда отложить сеанс</h2>
+    <p class="deck">Перед записью сверьте ограничения с инструкцией к вашей модели. Обсудите их с клиентом наедине. При сомнениях отложите процедуру до консультации врача.</p>
+    <div class="warnings">
+      <div>
+        <h3>Ограничения RLPRO</h3>
+        <p>По инструкции производителя процедуру нельзя проводить, если применим хотя бы один пункт.</p>
+        <ul>
+          <li>Беременность, её планирование или грудное вскармливание.</li>
+          <li>Повышенная чувствительность к свету или приём препаратов, которые её усиливают.</li>
+          <li>Судороги, вызванные светом, в том числе в прошлом.</li>
+          <li>Открытые раны на теле, даже вне выбранной зоны.</li>
+          <li>Фототип кожи V или VI по шкале Фицпатрика.</li>
+        </ul>
+        <p>При солнечном ожоге в последние две недели производитель рекомендует отложить процедуру.</p>
+        <a href="https://www.ideatherapy.com/wp-content/uploads/2025/04/RLPRO-Series-manual.pdf#page=14">Все предупреждения RLPRO, с. 27–28 (PDF)</a>
+      </div>
+      <div>
+        <h3>Когда нужен врач</h3>
+        <p>При заболеваниях глаз, онкологическом заболевании, после недавних медицинских или косметологических процедур сначала согласуйте применение света с врачом.</p>
+        <p>Если клиент не уверен, влияет ли лекарство на чувствительность к свету, предложите уточнить это у врача. Не советуйте прерывать лечение ради сеанса.</p>
+        <div class="stop"><h3>Если стало некомфортно</h3>
+          <p>Сразу выключите панель при боли, жжении или другом дискомфорте. При подозрении на нежелательную реакцию клиенту следует немедленно обратиться к врачу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="session" id="session">
+    <div class="wrap block">
+      <p class="label">04 &nbsp; / &nbsp; В салоне</p>
+      <h2>Как проходит сеанс</h2>
+      <p class="deck">Ниже приведён <a href="../#session">пример Red Lamp для RLPRO100 и RLPRO200</a>. Перед запуском проверьте настройки по инструкции к своей комплектации. Для других панелей они могут отличаться.</p>
+      <dl class="settings">
+        <div><dt>От панели до кожи</dt><dd>15 см</dd></div>
+        <div><dt>На весь сеанс</dt><dd>10 минут</dd></div>
+        <div><dt>Режим панели</dt><dd>RED + NIR</dd></div>
+      </dl>
+      <div class="pair process">
+        <img loading="lazy" src="../assets/relaxation-v1.webp" width="1254" height="1254" alt="Клиент в защитных очках сидит напротив панели на стойке">
+        <ol>
+          <li><h3>Обсудите ощущения</h3><p>Проверьте <a href="#safety">ограничения</a>. Объясните, что свет яркий, возможно лёгкое тепло. Договоритесь, как клиент даст сигнал остановиться.</p></li>
+          <li><h3>Подготовьте место</h3><p>Усадите клиента, откройте нужный участок кожи и отмерьте расстояние. Наденьте предусмотренные для панели защитные очки до включения света.</p></li>
+          <li><h3>Включите панель и таймер</h3><p>Сверьте режим, мощность и время. Оставайтесь рядом. В этом примере 10 минут включают смену положения тела. Не запускайте таймер заново для каждой стороны.</p></li>
+          <li><h3>Завершите процедуру</h3><p>Сначала выключите свет, затем помогите снять очки. Спросите о самочувствии. Подготовьте очки и оборудование к следующей записи по инструкции производителя.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block memo" id="memo">
+    <div>
+      <p class="label">05 &nbsp; / &nbsp; Памятка для команды</p>
+      <h2>До первой записи</h2>
+      <p>Проведите пробный запуск без клиента и замерьте весь цикл от подготовки до уборки. Так вы поймёте, сколько времени оставить в расписании.</p>
+      <p class="progress" aria-live="polite" hidden></p>
+      <button class="button print" hidden><svg class="icon" aria-hidden="true"><use href="#print"/></svg>Печать памятки</button>
+    </div>
+    <fieldset>
+      <legend class="sr">Подготовка салона</legend>
+      <label><input type="checkbox">Проверили модель и нашли актуальную инструкцию с ограничениями.</label>
+      <label><input type="checkbox">Проверили крепление, кабель, таймер и выключатель. Место сухое, провода не мешают проходу.</label>
+      <label><input type="checkbox">Подготовили подходящие защитные очки и средство для их обработки по инструкции.</label>
+      <label><input type="checkbox">Записали режим, мощность, время и расстояние для этой панели. Показали сотруднику, как их проверить.</label>
+      <label><input type="checkbox">Отрепетировали разговор об ограничениях, сигнал остановки и немедленное выключение света.</label>
+      <label><input type="checkbox">Заложили в расписание время на подготовку, сам сеанс и обработку оборудования.</label>
+    </fieldset>
+    <div class="print-only">Перед каждым сеансом проверьте ограничения по инструкции. Очки надевают до включения и снимают после выключения света. При дискомфорте сразу выключите панель. При подозрении на нежелательную реакцию клиенту следует немедленно обратиться к врачу.<br><br>Полный гид и источники · red-lamp.ru/v2/</div>
+  </section>
+
+  <section class="block wrap faq" id="faq">
+    <div><p class="label">06 &nbsp; / &nbsp; Вопросы клиентов</p><h2>Короткие ответы</h2></div>
+    <div>
+      <details><summary>Чем это отличается от солярия и сауны?</summary><p>В этих режимах панель излучает красный и ближний инфракрасный свет. Ультрафиолета для загара здесь нет. Во время сеанса можно почувствовать лёгкое тепло, но разогревать тело как в сауне не требуется.</p></details>
+      <details><summary>Как понять, что панель работает?</summary><p>Сотрудник проверяет режим на экране и следит за таймером. Ближний инфракрасный свет невидим. Не смотрите на диоды и не снимайте очки для проверки.</p></details>
+      <details><summary>Можно просто закрыть глаза?</summary><p>Нет. В салоне мы используем подходящие для панели защитные очки на протяжении всего сеанса. Закрытые глаза и солнечные очки такой защиты не заменяют.</p></details>
+      <details><summary>Можно оставить одежду?</summary><p>Открываем только участок, на который направлен свет. Ткань мешает свету попасть на кожу. Если вам неудобно, скажите об этом до начала процедуры.</p></details>
+      <details><summary>Сколько сеансов нужно для результата?</summary><p>Это зависит от цели и устройства. Нельзя заранее гарантировать эффект или назначить один курс всем. Если вас беспокоит состояние кожи или выпадение волос, начните с консультации дерматолога.</p></details>
+      <details><summary>Будет ли лучше, если сидеть дольше?</summary><p>Увеличение времени меняет дозу света и может вызвать раздражение кожи. Мы придерживаемся согласованных настроек и не продлеваем сеанс ради более быстрого результата.</p></details>
+    </div>
+  </section>
+
+  <section id="sources" class="wrap sources">
+    <h2>Источники и инструкции</h2>
+    <p>Гид помогает организовать услугу. Медицинские вопросы обсудите с врачом. При работе с оборудованием руководствуйтесь паспортом своей модели.</p>
+    <ul>
+      <li><a href="https://www.ideatherapy.com/wp-content/uploads/2025/04/RLPRO-Series-manual.pdf#page=8">IDEATHERAPY · Режимы и ограничения RLPRO, с. 15–16 и 27–28 (PDF)</a></li>
+      <li><a href="https://www.aad.org/public/cosmetic/safety/red-light-therapy">Американская академия дерматологии · Кожа, волосы и меры предосторожности</a></li>
+      <li><a href="https://my.clevelandclinic.org/health/treatments/22114-red-light-therapy">Cleveland Clinic · Как действует свет и что известно о результатах</a></li>
+      <li><a href="../#session">Red Lamp · Пример сеанса в первом издании гида</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="sun.svg" width="32" height="32" alt="">red lamp</a><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
